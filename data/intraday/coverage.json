@@ -1,0 +1,2193 @@
+[
+  {
+    "ticker": "ABCB4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ABCB4",
+    "interval": "1m",
+    "records": 2991,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ABCB4",
+    "interval": "5m",
+    "records": 7223,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ABEV3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ABEV3",
+    "interval": "1m",
+    "records": 3278,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ABEV3",
+    "interval": "5m",
+    "records": 7202,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "AGRO3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "AGRO3",
+    "interval": "1m",
+    "records": 2417,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "AGRO3",
+    "interval": "5m",
+    "records": 6825,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ALOS3",
+    "interval": "1h",
+    "records": 4311,
+    "first": "2023-10-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ALOS3",
+    "interval": "1m",
+    "records": 3267,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ALOS3",
+    "interval": "5m",
+    "records": 7177,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ALPA4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ALPA4",
+    "interval": "1m",
+    "records": 3272,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ALPA4",
+    "interval": "5m",
+    "records": 7225,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ANIM3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ANIM3",
+    "interval": "1m",
+    "records": 3253,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ANIM3",
+    "interval": "5m",
+    "records": 7183,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ASAI3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ASAI3",
+    "interval": "1m",
+    "records": 3257,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ASAI3",
+    "interval": "5m",
+    "records": 7182,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "AZZA3",
+    "interval": "1h",
+    "records": 2977,
+    "first": "2024-08-01",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "AZZA3",
+    "interval": "1m",
+    "records": 3281,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "AZZA3",
+    "interval": "5m",
+    "records": 7190,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "B3SA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "B3SA3",
+    "interval": "1m",
+    "records": 3262,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "B3SA3",
+    "interval": "5m",
+    "records": 7172,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BBAS3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BBAS3",
+    "interval": "1m",
+    "records": 3286,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BBAS3",
+    "interval": "5m",
+    "records": 7213,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BBDC3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BBDC3",
+    "interval": "1m",
+    "records": 3263,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BBDC3",
+    "interval": "5m",
+    "records": 7204,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BBDC4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BBDC4",
+    "interval": "1m",
+    "records": 3279,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BBDC4",
+    "interval": "5m",
+    "records": 7196,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BBSE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BBSE3",
+    "interval": "1m",
+    "records": 3297,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BBSE3",
+    "interval": "5m",
+    "records": 7228,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BEEF3",
+    "interval": "1h",
+    "records": 5198,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BEEF3",
+    "interval": "1m",
+    "records": 3277,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BEEF3",
+    "interval": "5m",
+    "records": 7195,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BPAC11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BPAC11",
+    "interval": "1m",
+    "records": 3257,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BPAC11",
+    "interval": "5m",
+    "records": 7180,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BRAP4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BRAP4",
+    "interval": "1m",
+    "records": 3218,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BRAP4",
+    "interval": "5m",
+    "records": 7202,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BRAV3",
+    "interval": "1h",
+    "records": 2789,
+    "first": "2024-09-09",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BRAV3",
+    "interval": "1m",
+    "records": 3266,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BRAV3",
+    "interval": "5m",
+    "records": 7177,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BRKM5",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BRKM5",
+    "interval": "1m",
+    "records": 3229,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BRKM5",
+    "interval": "5m",
+    "records": 7143,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "BRSR6",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "BRSR6",
+    "interval": "1m",
+    "records": 3139,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "BRSR6",
+    "interval": "5m",
+    "records": 7223,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CAML3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CAML3",
+    "interval": "1m",
+    "records": 2785,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CAML3",
+    "interval": "5m",
+    "records": 7218,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CASH3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CASH3",
+    "interval": "1m",
+    "records": 3102,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CASH3",
+    "interval": "5m",
+    "records": 7187,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CBAV3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CBAV3",
+    "interval": "1m",
+    "records": 3143,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CBAV3",
+    "interval": "5m",
+    "records": 7184,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CEAB3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CEAB3",
+    "interval": "1m",
+    "records": 3269,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CEAB3",
+    "interval": "5m",
+    "records": 7165,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CMIG4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CMIG4",
+    "interval": "1m",
+    "records": 3278,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CMIG4",
+    "interval": "5m",
+    "records": 7211,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CMIN3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CMIN3",
+    "interval": "1m",
+    "records": 3283,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CMIN3",
+    "interval": "5m",
+    "records": 7210,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "COGN3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "COGN3",
+    "interval": "1m",
+    "records": 3264,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "COGN3",
+    "interval": "5m",
+    "records": 7200,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CPFE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CPFE3",
+    "interval": "1m",
+    "records": 3283,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CPFE3",
+    "interval": "5m",
+    "records": 7212,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CPLE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CPLE3",
+    "interval": "1m",
+    "records": 3285,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CPLE3",
+    "interval": "5m",
+    "records": 6787,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CSAN3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CSAN3",
+    "interval": "1m",
+    "records": 3270,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CSAN3",
+    "interval": "5m",
+    "records": 7185,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CSMG3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CSMG3",
+    "interval": "1m",
+    "records": 3273,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CSMG3",
+    "interval": "5m",
+    "records": 7195,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CSNA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CSNA3",
+    "interval": "1m",
+    "records": 3266,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CSNA3",
+    "interval": "5m",
+    "records": 7190,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CURY3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CURY3",
+    "interval": "1m",
+    "records": 3274,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CURY3",
+    "interval": "5m",
+    "records": 7184,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CVCB3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CVCB3",
+    "interval": "1m",
+    "records": 3260,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CVCB3",
+    "interval": "5m",
+    "records": 7206,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "CYRE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "CYRE3",
+    "interval": "1m",
+    "records": 3247,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "CYRE3",
+    "interval": "5m",
+    "records": 7174,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "DIRR3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "DIRR3",
+    "interval": "1m",
+    "records": 3267,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "DIRR3",
+    "interval": "5m",
+    "records": 7184,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "DXCO3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "DXCO3",
+    "interval": "1m",
+    "records": 3206,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "DXCO3",
+    "interval": "5m",
+    "records": 7218,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ECOR3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ECOR3",
+    "interval": "1m",
+    "records": 3216,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ECOR3",
+    "interval": "5m",
+    "records": 7176,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ENEV3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ENEV3",
+    "interval": "1m",
+    "records": 3274,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ENEV3",
+    "interval": "5m",
+    "records": 7171,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ENGI11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ENGI11",
+    "interval": "1m",
+    "records": 3270,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ENGI11",
+    "interval": "5m",
+    "records": 7173,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "EQTL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "EQTL3",
+    "interval": "1m",
+    "records": 3267,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "EQTL3",
+    "interval": "5m",
+    "records": 7177,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "EZTC3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "EZTC3",
+    "interval": "1m",
+    "records": 3211,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "EZTC3",
+    "interval": "5m",
+    "records": 7204,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "FLRY3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "FLRY3",
+    "interval": "1m",
+    "records": 3242,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "FLRY3",
+    "interval": "5m",
+    "records": 7191,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GGBR4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "GGBR4",
+    "interval": "1m",
+    "records": 3255,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "GGBR4",
+    "interval": "5m",
+    "records": 7192,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GGPS3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "GGPS3",
+    "interval": "1m",
+    "records": 3280,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "GGPS3",
+    "interval": "5m",
+    "records": 7200,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GMAT3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "GMAT3",
+    "interval": "1m",
+    "records": 3266,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "GMAT3",
+    "interval": "5m",
+    "records": 7202,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GOAU4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "GOAU4",
+    "interval": "1m",
+    "records": 3279,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "GOAU4",
+    "interval": "5m",
+    "records": 7201,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GRND3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "GRND3",
+    "interval": "1m",
+    "records": 3217,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "GRND3",
+    "interval": "5m",
+    "records": 7229,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "GUAR3",
+    "interval": "1h",
+    "records": 4832,
+    "first": "2023-05-03",
+    "last": "2026-02-04"
+  },
+  {
+    "ticker": "HAPV3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "HAPV3",
+    "interval": "1m",
+    "records": 3241,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "HAPV3",
+    "interval": "5m",
+    "records": 7139,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "HYPE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "HYPE3",
+    "interval": "1m",
+    "records": 3277,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "HYPE3",
+    "interval": "5m",
+    "records": 7188,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ITSA4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ITSA4",
+    "interval": "1m",
+    "records": 3284,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ITSA4",
+    "interval": "5m",
+    "records": 7209,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ITUB3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ITUB3",
+    "interval": "1m",
+    "records": 3256,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ITUB3",
+    "interval": "5m",
+    "records": 7203,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "ITUB4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ITUB4",
+    "interval": "1m",
+    "records": 3271,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ITUB4",
+    "interval": "5m",
+    "records": 7204,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "JHSF3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "JHSF3",
+    "interval": "1m",
+    "records": 3224,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "JHSF3",
+    "interval": "5m",
+    "records": 7216,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "KEPL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "KEPL3",
+    "interval": "1m",
+    "records": 3209,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "KEPL3",
+    "interval": "5m",
+    "records": 7211,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "KLBN11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "KLBN11",
+    "interval": "1m",
+    "records": 3262,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "KLBN11",
+    "interval": "5m",
+    "records": 7206,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "LJQQ3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "LJQQ3",
+    "interval": "1m",
+    "records": 2975,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "LJQQ3",
+    "interval": "5m",
+    "records": 7197,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "LREN3",
+    "interval": "1h",
+    "records": 5198,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "LREN3",
+    "interval": "1m",
+    "records": 3270,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "LREN3",
+    "interval": "5m",
+    "records": 7182,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "LWSA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "LWSA3",
+    "interval": "1m",
+    "records": 3205,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "LWSA3",
+    "interval": "5m",
+    "records": 7216,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "MDIA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "MDIA3",
+    "interval": "1m",
+    "records": 2804,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "MDIA3",
+    "interval": "5m",
+    "records": 7195,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "MGLU3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "MGLU3",
+    "interval": "1m",
+    "records": 3265,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "MGLU3",
+    "interval": "5m",
+    "records": 7171,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "MOTV3",
+    "interval": "1h",
+    "records": 1685,
+    "first": "2025-05-02",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "MOTV3",
+    "interval": "1m",
+    "records": 3265,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "MOTV3",
+    "interval": "5m",
+    "records": 7168,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "MOVI3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "MOVI3",
+    "interval": "1m",
+    "records": 3258,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "MOVI3",
+    "interval": "5m",
+    "records": 7173,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "MRVE3",
+    "interval": "1h",
+    "records": 5193,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "MRVE3",
+    "interval": "1m",
+    "records": 3255,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "MRVE3",
+    "interval": "5m",
+    "records": 7174,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "NEOE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "NEOE3",
+    "interval": "1m",
+    "records": 2974,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "NEOE3",
+    "interval": "5m",
+    "records": 3530,
+    "first": "2026-02-27",
+    "last": "2026-05-04"
+  },
+  {
+    "ticker": "ONCO3",
+    "interval": "1h",
+    "records": 5089,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "ONCO3",
+    "interval": "1m",
+    "records": 2993,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "ONCO3",
+    "interval": "5m",
+    "records": 7104,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PCAR3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PCAR3",
+    "interval": "1m",
+    "records": 3001,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PCAR3",
+    "interval": "5m",
+    "records": 7160,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PETR3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PETR3",
+    "interval": "1m",
+    "records": 3279,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PETR3",
+    "interval": "5m",
+    "records": 7183,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PETR4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PETR4",
+    "interval": "1m",
+    "records": 3273,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PETR4",
+    "interval": "5m",
+    "records": 7196,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PGMN3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PGMN3",
+    "interval": "1m",
+    "records": 3271,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PGMN3",
+    "interval": "5m",
+    "records": 7200,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PLPL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PLPL3",
+    "interval": "1m",
+    "records": 3282,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PLPL3",
+    "interval": "5m",
+    "records": 7210,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "POMO4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "POMO4",
+    "interval": "1m",
+    "records": 3290,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "POMO4",
+    "interval": "5m",
+    "records": 7209,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "POSI3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "POSI3",
+    "interval": "1m",
+    "records": 2779,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "POSI3",
+    "interval": "5m",
+    "records": 7179,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PRIO3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PRIO3",
+    "interval": "1m",
+    "records": 3254,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PRIO3",
+    "interval": "5m",
+    "records": 7158,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "PSSA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "PSSA3",
+    "interval": "1m",
+    "records": 3281,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "PSSA3",
+    "interval": "5m",
+    "records": 7203,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "QUAL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "QUAL3",
+    "interval": "1m",
+    "records": 3126,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "QUAL3",
+    "interval": "5m",
+    "records": 7201,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RADL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RADL3",
+    "interval": "1m",
+    "records": 3235,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RADL3",
+    "interval": "5m",
+    "records": 7170,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RAIL3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RAIL3",
+    "interval": "1m",
+    "records": 3289,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RAIL3",
+    "interval": "5m",
+    "records": 7187,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RAIZ4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RAIZ4",
+    "interval": "1m",
+    "records": 3164,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RAIZ4",
+    "interval": "5m",
+    "records": 5535,
+    "first": "2026-02-27",
+    "last": "2026-06-05"
+  },
+  {
+    "ticker": "RAPT4",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RAPT4",
+    "interval": "1m",
+    "records": 3257,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RAPT4",
+    "interval": "5m",
+    "records": 7212,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RDOR3",
+    "interval": "1h",
+    "records": 5200,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RDOR3",
+    "interval": "1m",
+    "records": 3263,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RDOR3",
+    "interval": "5m",
+    "records": 7168,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RECV3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RECV3",
+    "interval": "1m",
+    "records": 3271,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RECV3",
+    "interval": "5m",
+    "records": 7200,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RENT3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RENT3",
+    "interval": "1m",
+    "records": 3261,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "RENT3",
+    "interval": "5m",
+    "records": 7165,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "RIAA3",
+    "interval": "1h",
+    "records": 334,
+    "first": "2026-02-05",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "RIAA3",
+    "interval": "5m",
+    "records": 6286,
+    "first": "2026-03-16",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SANB11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SANB11",
+    "interval": "1m",
+    "records": 3264,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SANB11",
+    "interval": "5m",
+    "records": 7210,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SAPR11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SAPR11",
+    "interval": "1m",
+    "records": 3263,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SAPR11",
+    "interval": "5m",
+    "records": 7215,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SBSP3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SBSP3",
+    "interval": "1m",
+    "records": 3262,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SBSP3",
+    "interval": "5m",
+    "records": 7175,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SEER3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SEER3",
+    "interval": "1m",
+    "records": 3188,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SEER3",
+    "interval": "5m",
+    "records": 7203,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SIMH3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SIMH3",
+    "interval": "1m",
+    "records": 3234,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SIMH3",
+    "interval": "5m",
+    "records": 7189,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SLCE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SLCE3",
+    "interval": "1m",
+    "records": 3292,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SLCE3",
+    "interval": "5m",
+    "records": 7220,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SMFT3",
+    "interval": "1h",
+    "records": 5198,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SMFT3",
+    "interval": "1m",
+    "records": 3276,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SMFT3",
+    "interval": "5m",
+    "records": 7184,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SMTO3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SMTO3",
+    "interval": "1m",
+    "records": 3213,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SMTO3",
+    "interval": "5m",
+    "records": 7216,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "SUZB3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "SUZB3",
+    "interval": "1m",
+    "records": 3287,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "SUZB3",
+    "interval": "5m",
+    "records": 7199,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "TAEE11",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "TAEE11",
+    "interval": "1m",
+    "records": 3290,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "TAEE11",
+    "interval": "5m",
+    "records": 7219,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "TIMS3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "TIMS3",
+    "interval": "1m",
+    "records": 3264,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "TIMS3",
+    "interval": "5m",
+    "records": 7185,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "TOTS3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "TOTS3",
+    "interval": "1m",
+    "records": 3262,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "TOTS3",
+    "interval": "5m",
+    "records": 7186,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "UGPA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "UGPA3",
+    "interval": "1m",
+    "records": 3275,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "UGPA3",
+    "interval": "5m",
+    "records": 7182,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "USIM5",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "USIM5",
+    "interval": "1m",
+    "records": 3278,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "USIM5",
+    "interval": "5m",
+    "records": 7204,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VALE3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "VALE3",
+    "interval": "1m",
+    "records": 3269,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "VALE3",
+    "interval": "5m",
+    "records": 7205,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VAMO3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "VAMO3",
+    "interval": "1m",
+    "records": 3253,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "VAMO3",
+    "interval": "5m",
+    "records": 7191,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VBBR3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "VBBR3",
+    "interval": "1m",
+    "records": 3267,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "VBBR3",
+    "interval": "5m",
+    "records": 7188,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VIVA3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "VIVA3",
+    "interval": "1m",
+    "records": 3276,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "VIVA3",
+    "interval": "5m",
+    "records": 7196,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VIVT3",
+    "interval": "1h",
+    "records": 5201,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "VIVT3",
+    "interval": "1m",
+    "records": 3279,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "VIVT3",
+    "interval": "5m",
+    "records": 7194,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "VULC3",
+    "interval": "5m",
+    "records": 1669,
+    "first": "2026-11-16",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "WEGE3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "WEGE3",
+    "interval": "1m",
+    "records": 3273,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "WEGE3",
+    "interval": "5m",
+    "records": 7196,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  },
+  {
+    "ticker": "YDUQ3",
+    "interval": "1h",
+    "records": 5202,
+    "first": "2023-04-25",
+    "last": "2026-04-16"
+  },
+  {
+    "ticker": "YDUQ3",
+    "interval": "1m",
+    "records": 3240,
+    "first": "2026-03-23",
+    "last": "2026-04-01"
+  },
+  {
+    "ticker": "YDUQ3",
+    "interval": "5m",
+    "records": 7168,
+    "first": "2026-02-27",
+    "last": "2026-12-14"
+  }
+]
