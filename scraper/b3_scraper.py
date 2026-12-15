@@ -94,3 +94,93 @@ def rebuild(root):
         match = pattern.fullmatch(path.name)
         if match:
             ticker, interval, suffix = match.groups()
+            sources.setdefault((ticker, interval), []).append((suffix, path))
+    if not sources:
+        raise ValueError('Nenhum arquivo individual encontrado')
+    for (ticker, interval), paths in sorted(sources.items()):
+        frames = []
+        # Consolidado individual tem precedência sobre snapshots anteriores.
+        for _, path in sorted(paths, key=lambda p: (p[0] == 'consolidated', p[0])):
+            df = read(path)
+            if not df['Ticker'].eq(ticker).all():
+                raise ValueError(f'Ticker incompatível: {path}')
+            frames.append(df)
+        df = clean(pd.concat(frames, ignore_index=True))
+        coverage.append(dict(ticker=ticker, interval=interval, records=len(df), first=df.Date.min(), last=df.Date.max()))
+        for month, part in df.groupby(df.Date.str[:7]):
+            groups.setdefault((interval, month), []).append(part)
+    expected = sum(x['records'] for x in coverage)
+    actual = 0
+    for (interval, month), frames in sorted(groups.items()):
+        df = clean(pd.concat(frames, ignore_index=True))
+        path = root / 'consolidated' / f'UNIFIED_ALL_{interval}_{month.replace("-", "_")}.txt'
+        write(df, path)
+        if not read(path).equals(df):
+            raise ValueError(f'Validação de conteúdo falhou: {path}')
+        actual += len(df)
+    if actual != expected:
+        raise ValueError(f'Validação de contagem falhou: {actual} != {expected}')
+    # O legado tem timeframe ambíguo. Preserva integralmente em backup externo ao Git.
+    backup = Path('migration_backup')
+    for path in root.glob('UNIFIED_ALL_*_consolidated.txt'):
+        backup.mkdir(exist_ok=True)
+        target = backup / path.name
+        shutil.copy2(path, target)
+        if path.stat().st_size != target.stat().st_size:
+            raise ValueError(f'Backup incompleto: {path}')
+        # Somente consolidados antigos são retirados da estrutura ativa.
+        if path.name.endswith('_consolidated.txt'):
+            path.unlink()
+    (root / 'coverage.json').write_text(json.dumps(coverage, indent=2), encoding='utf-8')
+    print(f'Migração validada: {actual} registros em {len(groups)} arquivos mensais')
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--interval', choices=INTERVALS, default='5m')
+    parser.add_argument('--tickers', nargs='+')
+    parser.add_argument('--data-dir', default='data/intraday')
+    parser.add_argument('--migrate-only', action='store_true')
+    args = parser.parse_args()
+    root = Path(args.data_dir)
+    root.mkdir(parents=True, exist_ok=True)
+    if args.migrate_only:
+        rebuild(root)
+        return 0
+    selected = tickers(args.tickers)
+    if not selected or any(not re.fullmatch(r'[A-Z0-9]+', t) for t in selected):
+        raise ValueError('Lista de tickers inválida')
+    if list(root.glob('UNIFIED_ALL_*_consolidated.txt')):
+        rebuild(root)
+    stamp = now().strftime('%Y%m%d')
+    results = {'timestamp': now().isoformat(), 'interval': args.interval, 'total_tickers': len(selected), 'success': [], 'failed': []}
+    frames = []
+    for ticker in selected:
+        df = fetch(ticker, args.interval)
+        if df is None:
+            results['failed'].append(ticker)
+        else:
+            write(clean(df), root / f'{ticker}_{args.interval}_{stamp}.txt')
+            merge(root / f'{ticker}_{args.interval}_consolidated.txt', df)
+            frames.append(df)
+            results['success'].append({'ticker': ticker, 'records': len(df), 'first': df.Date.min(), 'last': df.Date.max()})
+        time.sleep(2)
+    if frames:
+        unified = clean(pd.concat(frames, ignore_index=True))
+        for month, part in unified.groupby(unified.Date.str[:7]):
+            merge(root / 'consolidated' / f'UNIFIED_ALL_{args.interval}_{month.replace("-", "_")}.txt', part)
+        coverage = []
+        for path in sorted(root.glob('*_consolidated.txt')):
+            match = re.fullmatch(r'([A-Z0-9]+)_(1m|5m|15m|30m|1h)_consolidated.txt', path.name)
+            if match:
+                df = read(path)
+                coverage.append(dict(ticker=match[1], interval=match[2], records=len(df), first=df.Date.min(), last=df.Date.max()))
+        (root / 'coverage.json').write_text(json.dumps(coverage, indent=2), encoding='utf-8')
+    (root / f'summary_{now():%Y%m%d_%H%M%S}.json').write_text(json.dumps(results, indent=2), encoding='utf-8')
+    print(json.dumps(results, indent=2))
+    if os.getenv('GITHUB_OUTPUT'):
+        with open(os.environ['GITHUB_OUTPUT'], 'a') as f:
+            f.write(f"success_count={len(results['success'])}\nfailed_count={len(results['failed'])}\n")
+    return 0 if frames else 1
+
+if __name__ == '__main__':
+    raise SystemExit(main())
