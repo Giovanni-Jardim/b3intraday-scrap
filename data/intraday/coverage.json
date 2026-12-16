@@ -37,9 +37,9 @@
   {
     "ticker": "ABEV3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ABEV3",
@@ -93,9 +93,9 @@
   {
     "ticker": "ALOS3",
     "interval": "1h",
-    "records": 5465,
+    "records": 5475,
     "first": "2023-10-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ALOS3",
@@ -121,9 +121,9 @@
   {
     "ticker": "ALPA4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ALPA4",
@@ -140,6 +140,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "ALUP11",
+    "interval": "1h",
+    "records": 5071,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "ANIM3",
     "interval": "15m",
     "records": 837,
@@ -149,9 +156,9 @@
   {
     "ticker": "ANIM3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ANIM3",
@@ -177,9 +184,9 @@
   {
     "ticker": "ASAI3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ASAI3",
@@ -196,6 +203,34 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "AURA33",
+    "interval": "1h",
+    "records": 5071,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "AURE3",
+    "interval": "1h",
+    "records": 5071,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "AXIA3",
+    "interval": "1h",
+    "records": 1876,
+    "first": "2025-11-10",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "AXIA7",
+    "interval": "1h",
+    "records": 1666,
+    "first": "2025-12-23",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "AZZA3",
     "interval": "15m",
     "records": 837,
@@ -205,9 +240,9 @@
   {
     "ticker": "AZZA3",
     "interval": "1h",
-    "records": 4131,
+    "records": 4141,
     "first": "2024-08-01",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "AZZA3",
@@ -233,9 +268,9 @@
   {
     "ticker": "B3SA3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "B3SA3",
@@ -261,9 +296,9 @@
   {
     "ticker": "BBAS3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BBAS3",
@@ -289,9 +324,9 @@
   {
     "ticker": "BBDC3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BBDC3",
@@ -317,9 +352,9 @@
   {
     "ticker": "BBDC4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BBDC4",
@@ -345,9 +380,9 @@
   {
     "ticker": "BBSE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BBSE3",
@@ -373,9 +408,9 @@
   {
     "ticker": "BEEF3",
     "interval": "1h",
-    "records": 6352,
+    "records": 6362,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BEEF3",
@@ -401,9 +436,9 @@
   {
     "ticker": "BPAC11",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BPAC11",
@@ -429,9 +464,9 @@
   {
     "ticker": "BRAP4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BRAP4",
@@ -457,9 +492,9 @@
   {
     "ticker": "BRAV3",
     "interval": "1h",
-    "records": 3943,
+    "records": 3953,
     "first": "2024-09-09",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BRAV3",
@@ -513,9 +548,9 @@
   {
     "ticker": "BRSR6",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "BRSR6",
@@ -597,9 +632,9 @@
   {
     "ticker": "CBAV3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CBAV3",
@@ -625,9 +660,9 @@
   {
     "ticker": "CEAB3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CEAB3",
@@ -653,9 +688,9 @@
   {
     "ticker": "CMIG4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CMIG4",
@@ -681,9 +716,9 @@
   {
     "ticker": "CMIN3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CMIN3",
@@ -709,9 +744,9 @@
   {
     "ticker": "COGN3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "COGN3",
@@ -737,9 +772,9 @@
   {
     "ticker": "CPFE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CPFE3",
@@ -765,9 +800,9 @@
   {
     "ticker": "CPLE3",
     "interval": "1h",
-    "records": 6321,
+    "records": 6331,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CPLE3",
@@ -793,9 +828,9 @@
   {
     "ticker": "CSAN3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CSAN3",
@@ -821,9 +856,9 @@
   {
     "ticker": "CSMG3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CSMG3",
@@ -849,9 +884,9 @@
   {
     "ticker": "CSNA3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CSNA3",
@@ -877,9 +912,9 @@
   {
     "ticker": "CURY3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CURY3",
@@ -924,6 +959,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "CXSE3",
+    "interval": "1h",
+    "records": 5069,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "CYRE3",
     "interval": "15m",
     "records": 837,
@@ -933,9 +975,9 @@
   {
     "ticker": "CYRE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "CYRE3",
@@ -961,9 +1003,9 @@
   {
     "ticker": "DIRR3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "DIRR3",
@@ -1017,9 +1059,9 @@
   {
     "ticker": "ECOR3",
     "interval": "1h",
-    "records": 6354,
+    "records": 6364,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ECOR3",
@@ -1036,6 +1078,20 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "EGIE3",
+    "interval": "1h",
+    "records": 5073,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "EMBJ3",
+    "interval": "1h",
+    "records": 1910,
+    "first": "2025-11-03",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "ENEV3",
     "interval": "15m",
     "records": 837,
@@ -1045,9 +1101,9 @@
   {
     "ticker": "ENEV3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ENEV3",
@@ -1073,9 +1129,9 @@
   {
     "ticker": "ENGI11",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ENGI11",
@@ -1101,9 +1157,9 @@
   {
     "ticker": "EQTL3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "EQTL3",
@@ -1129,9 +1185,9 @@
   {
     "ticker": "EZTC3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "EZTC3",
@@ -1157,9 +1213,9 @@
   {
     "ticker": "FLRY3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "FLRY3",
@@ -1185,9 +1241,9 @@
   {
     "ticker": "GGBR4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "GGBR4",
@@ -1213,9 +1269,9 @@
   {
     "ticker": "GGPS3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "GGPS3",
@@ -1241,9 +1297,9 @@
   {
     "ticker": "GGRC11",
     "interval": "1h",
-    "records": 5094,
+    "records": 5104,
     "first": "2024-01-12",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "GGRC11",
@@ -1262,9 +1318,9 @@
   {
     "ticker": "GMAT3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "GMAT3",
@@ -1290,9 +1346,9 @@
   {
     "ticker": "GOAU4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "GOAU4",
@@ -1353,9 +1409,9 @@
   {
     "ticker": "HABT11",
     "interval": "1h",
-    "records": 5094,
+    "records": 5104,
     "first": "2024-01-12",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "HABT11",
@@ -1374,9 +1430,9 @@
   {
     "ticker": "HAPV3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "HAPV3",
@@ -1402,9 +1458,9 @@
   {
     "ticker": "HGBS11",
     "interval": "1h",
-    "records": 5094,
+    "records": 5104,
     "first": "2024-01-12",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "HGBS11",
@@ -1423,9 +1479,9 @@
   {
     "ticker": "HYPE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "HYPE3",
@@ -1442,6 +1498,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "IGTI11",
+    "interval": "1h",
+    "records": 5074,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "INLG11",
     "interval": "15m",
     "records": 651,
@@ -1451,15 +1514,29 @@
   {
     "ticker": "INLG11",
     "interval": "1h",
-    "records": 3841,
+    "records": 3851,
     "first": "2024-09-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "INLG11",
     "interval": "5m",
     "records": 781,
     "first": "2026-11-17",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "INTB3",
+    "interval": "1h",
+    "records": 5074,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "IRBR3",
+    "interval": "1h",
+    "records": 5074,
+    "first": "2024-01-16",
     "last": "2026-12-16"
   },
   {
@@ -1472,9 +1549,9 @@
   {
     "ticker": "ISAE4",
     "interval": "1h",
-    "records": 3590,
+    "records": 3600,
     "first": "2024-11-18",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ISAE4",
@@ -1493,9 +1570,9 @@
   {
     "ticker": "ITSA4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ITSA4",
@@ -1521,9 +1598,9 @@
   {
     "ticker": "ITUB3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ITUB3",
@@ -1549,9 +1626,9 @@
   {
     "ticker": "ITUB4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "ITUB4",
@@ -1577,9 +1654,9 @@
   {
     "ticker": "JHSF3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "JHSF3",
@@ -1633,9 +1710,9 @@
   {
     "ticker": "KLBN11",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "KLBN11",
@@ -1682,9 +1759,9 @@
   {
     "ticker": "KNRI11",
     "interval": "1h",
-    "records": 5094,
+    "records": 5104,
     "first": "2024-01-12",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "KNRI11",
@@ -1731,9 +1808,9 @@
   {
     "ticker": "LREN3",
     "interval": "1h",
-    "records": 6352,
+    "records": 6362,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "LREN3",
@@ -1778,6 +1855,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "MBRF3",
+    "interval": "1h",
+    "records": 2116,
+    "first": "2025-09-23",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "MDIA3",
     "interval": "15m",
     "records": 837,
@@ -1806,6 +1890,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "MDNE3",
+    "interval": "1h",
+    "records": 5074,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "MGLU3",
     "interval": "15m",
     "records": 837,
@@ -1815,9 +1906,9 @@
   {
     "ticker": "MGLU3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "MGLU3",
@@ -1843,9 +1934,9 @@
   {
     "ticker": "MOTV3",
     "interval": "1h",
-    "records": 2839,
+    "records": 2849,
     "first": "2025-05-02",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "MOTV3",
@@ -1871,9 +1962,9 @@
   {
     "ticker": "MOVI3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "MOVI3",
@@ -1899,9 +1990,9 @@
   {
     "ticker": "MRVE3",
     "interval": "1h",
-    "records": 6347,
+    "records": 6357,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "MRVE3",
@@ -1915,6 +2006,20 @@
     "interval": "5m",
     "records": 7267,
     "first": "2026-02-27",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "MULT3",
+    "interval": "1h",
+    "records": 5073,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "NATU3",
+    "interval": "1h",
+    "records": 2527,
+    "first": "2025-07-02",
     "last": "2026-12-16"
   },
   {
@@ -1967,6 +2072,20 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "ORVR3",
+    "interval": "1h",
+    "records": 5080,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "PASS3",
+    "interval": "1h",
+    "records": 1050,
+    "first": "2026-05-11",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "PCAR3",
     "interval": "15m",
     "records": 837,
@@ -2004,9 +2123,9 @@
   {
     "ticker": "PETR3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "PETR3",
@@ -2032,9 +2151,9 @@
   {
     "ticker": "PETR4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "PETR4",
@@ -2060,9 +2179,9 @@
   {
     "ticker": "PGMN3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "PGMN3",
@@ -2116,9 +2235,9 @@
   {
     "ticker": "POMO4",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "POMO4",
@@ -2172,9 +2291,9 @@
   {
     "ticker": "PRIO3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "PRIO3",
@@ -2200,9 +2319,9 @@
   {
     "ticker": "PSSA3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "PSSA3",
@@ -2270,9 +2389,9 @@
   {
     "ticker": "RADL3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "RADL3",
@@ -2298,9 +2417,9 @@
   {
     "ticker": "RAIL3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "RAIL3",
@@ -2375,9 +2494,9 @@
   {
     "ticker": "RDOR3",
     "interval": "1h",
-    "records": 6354,
+    "records": 6364,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "RDOR3",
@@ -2431,9 +2550,9 @@
   {
     "ticker": "RENT3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "RENT3",
@@ -2480,9 +2599,9 @@
   {
     "ticker": "SANB11",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SANB11",
@@ -2508,9 +2627,9 @@
   {
     "ticker": "SAPR11",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SAPR11",
@@ -2527,6 +2646,20 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "SAUD3",
+    "interval": "1h",
+    "records": 1073,
+    "first": "2026-05-05",
+    "last": "2026-12-16"
+  },
+  {
+    "ticker": "SBFG3",
+    "interval": "1h",
+    "records": 5070,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "SBSP3",
     "interval": "15m",
     "records": 837,
@@ -2536,9 +2669,9 @@
   {
     "ticker": "SBSP3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SBSP3",
@@ -2592,9 +2725,9 @@
   {
     "ticker": "SIMH3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SIMH3",
@@ -2620,9 +2753,9 @@
   {
     "ticker": "SLCE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SLCE3",
@@ -2648,9 +2781,9 @@
   {
     "ticker": "SMFT3",
     "interval": "1h",
-    "records": 6352,
+    "records": 6362,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SMFT3",
@@ -2676,9 +2809,9 @@
   {
     "ticker": "SMTO3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SMTO3",
@@ -2704,9 +2837,9 @@
   {
     "ticker": "SUZB3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "SUZB3",
@@ -2732,9 +2865,9 @@
   {
     "ticker": "TAEE11",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "TAEE11",
@@ -2751,6 +2884,13 @@
     "last": "2026-12-16"
   },
   {
+    "ticker": "TEND3",
+    "interval": "1h",
+    "records": 5071,
+    "first": "2024-01-16",
+    "last": "2026-12-16"
+  },
+  {
     "ticker": "TIMS3",
     "interval": "15m",
     "records": 837,
@@ -2760,9 +2900,9 @@
   {
     "ticker": "TIMS3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "TIMS3",
@@ -2788,9 +2928,9 @@
   {
     "ticker": "TOTS3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "TOTS3",
@@ -2816,9 +2956,9 @@
   {
     "ticker": "UGPA3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "UGPA3",
@@ -2844,9 +2984,9 @@
   {
     "ticker": "USIM5",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "USIM5",
@@ -2872,9 +3012,9 @@
   {
     "ticker": "VALE3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "VALE3",
@@ -2900,9 +3040,9 @@
   {
     "ticker": "VAMO3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "VAMO3",
@@ -2928,9 +3068,9 @@
   {
     "ticker": "VBBR3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "VBBR3",
@@ -2956,9 +3096,9 @@
   {
     "ticker": "VIVA3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "VIVA3",
@@ -2984,9 +3124,9 @@
   {
     "ticker": "VIVT3",
     "interval": "1h",
-    "records": 6355,
+    "records": 6365,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "VIVT3",
@@ -3033,9 +3173,9 @@
   {
     "ticker": "WEGE3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "WEGE3",
@@ -3061,9 +3201,9 @@
   {
     "ticker": "YDUQ3",
     "interval": "1h",
-    "records": 6356,
+    "records": 6366,
     "first": "2023-04-25",
-    "last": "2026-12-15"
+    "last": "2026-12-16"
   },
   {
     "ticker": "YDUQ3",
