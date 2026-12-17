@@ -29,7 +29,7 @@ def collect(interval, root):
             df['Ticker'] = 'DOWFUT'
             df['Date'] = df.index.strftime('%Y-%m-%d')
             df['Time'] = '00:00:00' if interval == '1d' else df.index.strftime('%H:%M:%S')
-            df = df[COLS]
+            df = df[COLS].reset_index(drop=True)
             break
         except Exception as exc:
             print(f'Tentativa {attempt+1}: {exc}', flush=True)
