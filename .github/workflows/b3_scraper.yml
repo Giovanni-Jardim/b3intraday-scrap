@@ -79,7 +79,19 @@ jobs:
                   raise SystemExit(f'Arquivo acima de 90 MiB: {name}')
           PY
           git commit -m "Auto-update: Dados intraday B3 $(date -u +'%Y-%m-%d %H:%M UTC')"
-          git push
+          --git pus
+
+          for attempt in 1 2 3; do
+              echo "Tentativa de publicacao: $attempt"
+              git pull --rebase origin "$GITHUB_REF_NAME" || exit 1
+              if git push origin "HEAD:$GITHUB_REF_NAME"; then
+                  exit 0
+              fi
+              sleep 5
+          done
+          echo "Falha ao publicar apos 3 tentativas"
+          exit 1
+          
       - name: Create issue on failure
         if: failure()
         uses: actions/github-script@v8
