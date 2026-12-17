@@ -79,7 +79,7 @@ jobs:
                   raise SystemExit(f'Arquivo acima de 90 MiB: {name}')
           PY
           git commit -m "Auto-update: Dados intraday B3 $(date -u +'%Y-%m-%d %H:%M UTC')"
-          --git pus
+     
 
           for attempt in 1 2 3; do
               echo "Tentativa de publicacao: $attempt"
