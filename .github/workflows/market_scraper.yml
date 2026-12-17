@@ -1,0 +1,93 @@
+
+name: IBOV and DOLAR Market Scraper
+
+on:
+  schedule:
+    - cron: '0 9,15,21 * * 1-5'
+    - cron: '30 2 * * 2-6'
+
+  workflow_dispatch:
+    inputs:
+      interval:
+        description: 'Granularidade da coleta'
+        type: choice
+        default: all
+        options: [all, 1m, 5m, 15m, 30m, 1h, 1d]
+
+      asset:
+        description: 'Ativo para coleta'
+        type: choice
+        default: all
+        options: [all, IBOV, DOLAR]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-scraper-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: python -m pip install yfinance pandas tzdata
+
+      - name: Collect market data
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+          INTERVAL: ${{ inputs.interval }}
+          ASSET: ${{ inputs.asset }}
+        run: |
+          if [[ "$EVENT" == "workflow_dispatch" ]]; then
+            python scraper/market_scraper.py --interval "$INTERVAL" --asset "$ASSET"
+          elif [[ "$SCHEDULE" == "30 2 * * 2-6" ]]; then
+            python scraper/market_scraper.py --interval all
+          else
+            status=0
+            python scraper/market_scraper.py --interval 1m || status=1
+            python scraper/market_scraper.py --interval 5m || status=1
+            exit "$status"
+          fi
+
+      - name: Commit and push market data
+        if: ${{ !cancelled() && (success() || failure()) }}
+        run: |
+          if [[ ! -d data/market/consolidated ]]; then
+            echo 'No market data directory found.'
+            exit 0
+          fi
+
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
+          git add -- data/market/consolidated/
+
+          if git diff --cached --quiet; then
+            echo 'No changes to commit.'
+            exit 0
+          fi
+
+          git commit -m 'Auto-update: IBOV and DOLAR market data'
+
+          for attempt in 1 2 3; do
+            git pull --rebase origin "$GITHUB_REF_NAME" || exit 1
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then
+              exit 0
+            fi
+            sleep 5
+          done
+
+          exit 1
