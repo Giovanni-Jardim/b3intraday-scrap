@@ -1,0 +1,656 @@
+{
+  "timestamp": "2026-12-22T19:59:13.658208-03:00",
+  "interval": "5m",
+  "total_tickers": 108,
+  "success": [
+    {
+      "ticker": "ABEV3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ALOS3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ALPA4",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ALUP11",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ANIM3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ASAI3",
+      "records": 1665,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "AURA33",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "AURE3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "AXIA3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "AXIA7",
+      "records": 1647,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "AZZA3",
+      "records": 1672,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "B3SA3",
+      "records": 1666,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BBAS3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BBDC3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BBDC4",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BBSE3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BEEF3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BPAC11",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BRAP4",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BRAV3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "BRSR6",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CBAV3",
+      "records": 1656,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CEAB3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CMIG4",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CMIN3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "COGN3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CPFE3",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CPLE3",
+      "records": 1257,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CSAN3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CSMG3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CSNA3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CURY3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CXSE3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "CYRE3",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "DIRR3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ECOR3",
+      "records": 1672,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "EGIE3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "EMBJ3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ENEV3",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ENGI11",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "EQTL3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "EZTC3",
+      "records": 1672,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "FLRY3",
+      "records": 1664,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "GGBR4",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "GGPS3",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "GMAT3",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "GOAU4",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "HAPV3",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "HYPE3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "IGTI11",
+      "records": 1670,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "INTB3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "IRBR3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ISAE4",
+      "records": 1663,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ITSA4",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ITUB3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ITUB4",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "JHSF3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "KLBN11",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "LREN3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MBRF3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MDNE3",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MGLU3",
+      "records": 1657,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MOTV3",
+      "records": 1651,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MOVI3",
+      "records": 1665,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MRVE3",
+      "records": 1664,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "MULT3",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "NATU3",
+      "records": 1666,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "ORVR3",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PASS3",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PETR3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PETR4",
+      "records": 1668,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PGMN3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "POMO4",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PRIO3",
+      "records": 1664,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PSSA3",
+      "records": 1672,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "RADL3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "RAIL3",
+      "records": 1670,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "RDOR3",
+      "records": 1674,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "RENT3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SANB11",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SAPR11",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SAUD3",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SBFG3",
+      "records": 1670,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SBSP3",
+      "records": 1666,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SIMH3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SLCE3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SMFT3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SMTO3",
+      "records": 1675,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "SUZB3",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "TAEE11",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "TEND3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "TIMS3",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "TOTS3",
+      "records": 1667,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "UGPA3",
+      "records": 1671,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "USIM5",
+      "records": 1676,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "VALE3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "VAMO3",
+      "records": 1670,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "VBBR3",
+      "records": 1672,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "VIVA3",
+      "records": 1673,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "VIVT3",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "WEGE3",
+      "records": 1677,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "YDUQ3",
+      "records": 1669,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "INLG11",
+      "records": 745,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "GGRC11",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "HABT11",
+      "records": 1587,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "HGBS11",
+      "records": 1679,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "PVBI11",
+      "records": 1678,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    },
+    {
+      "ticker": "KNRI11",
+      "records": 1680,
+      "first": "2026-11-25",
+      "last": "2026-12-22"
+    }
+  ],
+  "failed": []
+}
